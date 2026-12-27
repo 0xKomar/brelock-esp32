@@ -1,10 +1,10 @@
-**Projekt hardware’owy — demo działania fizycznego prototypu pokazujemy na filmie załączonym do zgłoszenia.**
+# breLock · Brelok do automatycznej blokady komputera
 
-# breLock
+**Pierwsze miejsce na PUTCyberDays 2026 w Poznaniu zdobył [kwietniowy prototyp](https://github.com/0xKomar/brelock-putcyberdays).** To repozytorium pokazuje jego dalszy rozwój.
 
-*Twoja obecność jest kluczem.*
+<p align="center"><img width="38%" src="products/brelock/apps/website/public/screenshots/desktop-calibration.jpg" alt="Kalibracja przy biurku"> <img width="38%" src="products/brelock/apps/website/public/screenshots/desktop-status.jpg" alt="Stan po wysłaniu żądania blokady"></p>
 
-> **Załączona prezentacja jest kluczowym materiałem do zapoznania się z projektem i jego oceny.** Zawiera więcej danych, najważniejsze informacje oraz zdjęcia projektu. Strona internetowa przedstawia tylko ogólną zasadę działania — po szczegóły przejdź do prezentacji.
+*Od kalibracji przy biurku do oczekiwania na powrót użytkownika.*
 
 **breLock to fizyczny brelok Bluetooth i mała aplikacja desktopowa, które pomagają chronić komputer pozostawiony bez opieki.** Zabierasz brelok ze sobą, odchodzisz od biurka, a aplikacja rozpoznaje oddalenie i po jego potwierdzeniu wysyła żądanie systemowej blokady ekranu.
 
